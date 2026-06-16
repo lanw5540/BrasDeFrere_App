@@ -1,0 +1,58 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\utilisateur\\documents\\brasdefrereapp\\brasdefrereapp\\brasdefrereapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\utilisateur\\documents\\brasdefrereapp\\brasdefrereapp\\brasdefrereapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml",
+              "RelativeToolTip": "BrasDeFrereApp\\MainPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T03:26:12.893Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\AppShell.xaml",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\AppShell.xaml",
+              "RelativeToolTip": "BrasDeFrereApp\\AppShell.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-16T03:20:37.448Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
