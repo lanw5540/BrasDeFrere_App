@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BrasDeFrereApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+c563057ad6637e3333d93e3665876762c52f1969")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0+deac1013402738b3bafc41713668a648c77e86c0")]
 [assembly: System.Reflection.AssemblyProductAttribute("BrasDeFrereApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BrasDeFrereApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
