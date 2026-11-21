@@ -12,37 +12,61 @@ build_property.PlatformNeutralAssembly =
 build_property.EnforceExtendedAnalyzerRules = 
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = BrasDeFrereApp
-build_property.ProjectDir = C:\Users\Utilisateur\Documents\BrasDeFrereApp\BrasDeFrereApp\BrasDeFrereApp\
+build_property.ProjectDir = C:\Users\willi\OneDrive\Documents\ProjetMobile\BrasDeFrere_App\BrasDeFrereApp\BrasDeFrereApp\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.EffectiveAnalysisLevelStyle = 9.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Utilisateur/Documents/BrasDeFrereApp/BrasDeFrereApp/BrasDeFrereApp/App.xaml]
+[C:/Users/willi/OneDrive/Documents/ProjetMobile/BrasDeFrere_App/BrasDeFrereApp/BrasDeFrereApp/App.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = BrasDeFrereApp.App.xaml
 build_metadata.AdditionalFiles.TargetPath = App.xaml
 build_metadata.AdditionalFiles.RelativePath = App.xaml
 
-[C:/Users/Utilisateur/Documents/BrasDeFrereApp/BrasDeFrereApp/BrasDeFrereApp/AppShell.xaml]
+[C:/Users/willi/OneDrive/Documents/ProjetMobile/BrasDeFrere_App/BrasDeFrereApp/BrasDeFrereApp/AppShell.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = BrasDeFrereApp.AppShell.xaml
 build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
 build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
 
-[C:/Users/Utilisateur/Documents/BrasDeFrereApp/BrasDeFrereApp/BrasDeFrereApp/MainPage.xaml]
+[C:/Users/willi/OneDrive/Documents/ProjetMobile/BrasDeFrere_App/BrasDeFrereApp/BrasDeFrereApp/MainPage.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = BrasDeFrereApp.MainPage.xaml
 build_metadata.AdditionalFiles.TargetPath = MainPage.xaml
 build_metadata.AdditionalFiles.RelativePath = MainPage.xaml
 
-[C:/Users/Utilisateur/Documents/BrasDeFrereApp/BrasDeFrereApp/BrasDeFrereApp/Resources/Styles/Colors.xaml]
+[C:/Users/willi/OneDrive/Documents/ProjetMobile/BrasDeFrere_App/BrasDeFrereApp/BrasDeFrereApp/Pages/CatalogPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BrasDeFrereApp.Pages.CatalogPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\CatalogPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\CatalogPage.xaml
+
+[C:/Users/willi/OneDrive/Documents/ProjetMobile/BrasDeFrere_App/BrasDeFrereApp/BrasDeFrereApp/Pages/ClientsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BrasDeFrereApp.Pages.ClientsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\ClientsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\ClientsPage.xaml
+
+[C:/Users/willi/OneDrive/Documents/ProjetMobile/BrasDeFrere_App/BrasDeFrereApp/BrasDeFrereApp/Pages/InvoicePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BrasDeFrereApp.Pages.InvoicePage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\InvoicePage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\InvoicePage.xaml
+
+[C:/Users/willi/OneDrive/Documents/ProjetMobile/BrasDeFrere_App/BrasDeFrereApp/BrasDeFrereApp/Pages/JobDetailPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = BrasDeFrereApp.Pages.JobDetailPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Pages\JobDetailPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Pages\JobDetailPage.xaml
+
+[C:/Users/willi/OneDrive/Documents/ProjetMobile/BrasDeFrere_App/BrasDeFrereApp/BrasDeFrereApp/Resources/Styles/Colors.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = BrasDeFrereApp.Resources.Styles.Colors.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
 build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
 
-[C:/Users/Utilisateur/Documents/BrasDeFrereApp/BrasDeFrereApp/BrasDeFrereApp/Resources/Styles/Styles.xaml]
+[C:/Users/willi/OneDrive/Documents/ProjetMobile/BrasDeFrere_App/BrasDeFrereApp/BrasDeFrereApp/Resources/Styles/Styles.xaml]
 build_metadata.AdditionalFiles.GenKind = Xaml
 build_metadata.AdditionalFiles.ManifestResourceName = BrasDeFrereApp.Resources.Styles.Styles.xaml
 build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml

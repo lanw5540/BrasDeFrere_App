@@ -1,17 +1,49 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\",
+  "WorkspaceRootPath": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\utilisateur\\documents\\brasdefrereapp\\brasdefrereapp\\brasdefrereapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\models\\client.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\utilisateur\\documents\\brasdefrereapp\\brasdefrereapp\\brasdefrereapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\models\\furniturecatalogitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\models\\furniturecatalogitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\models\\jobfurnitureitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\models\\jobfurnitureitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\models\\movingjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\models\\movingjob.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\models\\paymentmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\models\\paymentmethods.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\services\\jobstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\services\\jobstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\pages\\jobdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\pages\\jobdetailpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\pages\\catalogpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\pages\\catalogpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\mainpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\utilisateur\\documents\\brasdefrereapp\\brasdefrereapp\\brasdefrereapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\mainpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|c:\\users\\willi\\onedrive\\documents\\projetmobile\\brasdefrere_app\\brasdefrereapp\\brasdefrereapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
       "RelativeMoniker": "D:0:0:{09D32AE3-A57E-4A89-BE3B-E90E506E5383}|BrasDeFrereApp\\BrasDeFrereApp.csproj|solutionrelative:brasdefrereapp\\appshell.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     }
   ],
@@ -22,43 +54,138 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 9,
               "Title": "MainPage.xaml",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml",
               "RelativeDocumentMoniker": "BrasDeFrereApp\\MainPage.xaml",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml",
               "RelativeToolTip": "BrasDeFrereApp\\MainPage.xaml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAMgAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-06-16T03:26:12.893Z",
-              "IsPinned": true,
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MainPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml.cs",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\MainPage.xaml.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml.cs",
+              "RelativeToolTip": "BrasDeFrereApp\\MainPage.xaml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-06-17T21:14:22.636Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Client.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\Client.cs",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\Models\\Client.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\Client.cs",
+              "RelativeToolTip": "BrasDeFrereApp\\Models\\Client.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T04:54:37.525Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "MainPage.xaml.cs",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml.cs",
-              "RelativeDocumentMoniker": "BrasDeFrereApp\\MainPage.xaml.cs",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\MainPage.xaml.cs",
-              "RelativeToolTip": "BrasDeFrereApp\\MainPage.xaml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Title": "FurnitureCatalogItem.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\FurnitureCatalogItem.cs",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\Models\\FurnitureCatalogItem.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\FurnitureCatalogItem.cs",
+              "RelativeToolTip": "BrasDeFrereApp\\Models\\FurnitureCatalogItem.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAiwAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-06-17T21:14:22.636Z",
-              "IsPinned": true,
-              "EditorCaption": ""
+              "WhenOpened": "2026-11-21T04:54:29.698Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "JobFurnitureItem.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\JobFurnitureItem.cs",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\Models\\JobFurnitureItem.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\JobFurnitureItem.cs",
+              "RelativeToolTip": "BrasDeFrereApp\\Models\\JobFurnitureItem.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAowAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T04:54:23.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MovingJob.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\MovingJob.cs",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\Models\\MovingJob.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\MovingJob.cs",
+              "RelativeToolTip": "BrasDeFrereApp\\Models\\MovingJob.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T04:53:28.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "PaymentMethods.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\PaymentMethods.cs",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\Models\\PaymentMethods.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Models\\PaymentMethods.cs",
+              "RelativeToolTip": "BrasDeFrereApp\\Models\\PaymentMethods.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T04:53:03.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "JobStorageService.cs",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Services\\JobStorageService.cs",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\Services\\JobStorageService.cs",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Services\\JobStorageService.cs",
+              "RelativeToolTip": "BrasDeFrereApp\\Services\\JobStorageService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-21T04:46:06.019Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "JobDetailPage.xaml",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Pages\\JobDetailPage.xaml",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\Pages\\JobDetailPage.xaml",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Pages\\JobDetailPage.xaml",
+              "RelativeToolTip": "BrasDeFrereApp\\Pages\\JobDetailPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-21T04:46:00.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CatalogPage.xaml",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Pages\\CatalogPage.xaml",
+              "RelativeDocumentMoniker": "BrasDeFrereApp\\Pages\\CatalogPage.xaml",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\Pages\\CatalogPage.xaml",
+              "RelativeToolTip": "BrasDeFrereApp\\Pages\\CatalogPage.xaml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-11-21T04:45:58.141Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "AppShell.xaml",
-              "DocumentMoniker": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\AppShell.xaml",
+              "DocumentMoniker": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\AppShell.xaml",
               "RelativeDocumentMoniker": "BrasDeFrereApp\\AppShell.xaml",
-              "ToolTip": "C:\\Users\\Utilisateur\\Documents\\BrasDeFrereApp\\BrasDeFrereApp\\BrasDeFrereApp\\AppShell.xaml",
+              "ToolTip": "C:\\Users\\willi\\OneDrive\\Documents\\ProjetMobile\\BrasDeFrere_App\\BrasDeFrereApp\\BrasDeFrereApp\\AppShell.xaml",
               "RelativeToolTip": "BrasDeFrereApp\\AppShell.xaml",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",

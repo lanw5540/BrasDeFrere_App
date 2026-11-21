@@ -1,0 +1,169 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:BrasDeFrereApp.Models"
+             x:Class="BrasDeFrereApp.Pages.CatalogPage"
+             Title="Catalogue de meubles"
+             BackgroundColor="{AppThemeBinding Light={StaticResource PageBackgroundLight}, Dark={StaticResource PageBackgroundDark}}">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="16" Padding="16">
+
+            <!-- Carte d'ajout / modification au catalogue -->
+            <Border BackgroundColor="{AppThemeBinding Light={StaticResource CardBackgroundLight}, Dark={StaticResource CardBackgroundDark}}"
+                    Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 16"
+                    Padding="16">
+                <VerticalStackLayout Spacing="10">
+                    <Label x:Name="FormTitleLabel"
+                           Text="Ajouter un meuble au catalogue"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
+
+                    <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                            StrokeShape="RoundRectangle 10"
+                            Padding="10,2">
+                        <Entry x:Name="NameEntry"
+                               Placeholder="Nom du meuble (ex. Congélateur)" />
+                    </Border>
+
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="10,2">
+                            <Entry x:Name="WeightEntry"
+                                   Placeholder="Poids (kg)"
+                                   Keyboard="Numeric" />
+                        </Border>
+
+                        <Border Grid.Column="1"
+                                Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="10,2">
+                            <Entry x:Name="PriceEntry"
+                                   Placeholder="Prix ($)"
+                                   Keyboard="Numeric" />
+                        </Border>
+                    </Grid>
+
+                    <Label Text="Dimensions (cm) — optionnel"
+                           FontSize="12"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+
+                    <Grid ColumnDefinitions="*,*,*" ColumnSpacing="8">
+                        <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="8,2">
+                            <Entry x:Name="LengthEntry"
+                                   Placeholder="Long."
+                                   Keyboard="Numeric" />
+                        </Border>
+
+                        <Border Grid.Column="1"
+                                Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="8,2">
+                            <Entry x:Name="WidthEntry"
+                                   Placeholder="Larg."
+                                   Keyboard="Numeric" />
+                        </Border>
+
+                        <Border Grid.Column="2"
+                                Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="8,2">
+                            <Entry x:Name="HeightEntry"
+                                   Placeholder="Haut."
+                                   Keyboard="Numeric" />
+                        </Border>
+                    </Grid>
+
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                        <Button x:Name="SaveCatalogButton"
+                                Text="+ Ajouter au catalogue"
+                                Clicked="OnSaveCatalogItemClicked"
+                                BackgroundColor="{StaticResource Accent}"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="12" />
+
+                        <Button x:Name="CancelEditButton"
+                                Grid.Column="1"
+                                Text="Annuler"
+                                IsVisible="False"
+                                Clicked="OnCancelEditClicked"
+                                BackgroundColor="{AppThemeBinding Light={StaticResource Gray200}, Dark={StaticResource Gray600}}"
+                                TextColor="{AppThemeBinding Light={StaticResource Gray900}, Dark={StaticResource White}}"
+                                FontAttributes="Bold"
+                                CornerRadius="12" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Liste des meubles enregistrés -->
+            <VerticalStackLayout Spacing="2">
+                <Label x:Name="CatalogCountLabel"
+                       Text="Meubles enregistrés"
+                       FontSize="15"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
+                <Label Text="Appuyez sur un meuble pour modifier son poids, ses dimensions ou son prix."
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+            </VerticalStackLayout>
+
+            <VerticalStackLayout x:Name="CatalogListLayout" Spacing="8">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="models:FurnitureCatalogItem">
+                        <Border BackgroundColor="{AppThemeBinding Light={StaticResource CardBackgroundLight}, Dark={StaticResource CardBackgroundDark}}"
+                                Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 14"
+                                Padding="14,12">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnCatalogItemTapped" CommandParameter="{Binding .}" />
+                            </Border.GestureRecognizers>
+
+                            <Grid ColumnDefinitions="*,Auto,Auto" ColumnSpacing="10">
+                                <VerticalStackLayout Spacing="2" VerticalOptions="Center">
+                                    <Label Text="{Binding Name}"
+                                           FontSize="15"
+                                           FontAttributes="Bold" />
+                                    <Label Text="{Binding CatalogSubtitle}"
+                                           FontSize="12"
+                                           TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                                </VerticalStackLayout>
+
+                                <Label Grid.Column="1"
+                                       Text="{Binding Price, StringFormat='{0:0.00} $'}"
+                                       FontSize="15"
+                                       FontAttributes="Bold"
+                                       TextColor="{StaticResource Accent}"
+                                       VerticalOptions="Center" />
+
+                                <Button Grid.Column="2"
+                                        Text="✕"
+                                        Clicked="OnDeleteCatalogItemClicked"
+                                        CommandParameter="{Binding .}"
+                                        WidthRequest="38"
+                                        HeightRequest="38"
+                                        MinimumWidthRequest="38"
+                                        MinimumHeightRequest="38"
+                                        Padding="0"
+                                        CornerRadius="8"
+                                        BackgroundColor="{AppThemeBinding Light={StaticResource Gray100}, Dark={StaticResource Gray900}}"
+                                        TextColor="{StaticResource Danger}"
+                                        FontAttributes="Bold"
+                                        VerticalOptions="Center" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

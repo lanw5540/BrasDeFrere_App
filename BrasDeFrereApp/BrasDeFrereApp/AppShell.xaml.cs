@@ -1,10 +1,13 @@
-﻿namespace BrasDeFrereApp
+﻿using BrasDeFrereApp.Pages;
+
+namespace BrasDeFrereApp;
+
+public partial class AppShell : Shell
 {
-    public partial class AppShell : Shell
+    public AppShell()
     {
-        public AppShell()
-        {
-            InitializeComponent();
-        }
+        InitializeComponent();
+        Routing.RegisterRoute(nameof(JobDetailPage), typeof(JobDetailPage));
+        Routing.RegisterRoute(nameof(InvoicePage), typeof(InvoicePage));
     }
 }

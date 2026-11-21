@@ -1,34 +1,206 @@
 ﻿<?xml version="1.0" encoding="utf-8" ?>
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
-             x:Class="BrasDeFrereApp.MainPage">
+             xmlns:models="clr-namespace:BrasDeFrereApp.Models"
+             x:Class="BrasDeFrereApp.MainPage"
+             Title="Calendrier"
+             BackgroundColor="{AppThemeBinding Light={StaticResource PageBackgroundLight}, Dark={StaticResource PageBackgroundDark}}">
 
-    <Grid RowDefinitions=" 100, Auto, *"
-          ColumnDefinitions=".75*,.25*"
-          Padding="10"
-          RowSpacing="10"
-          ColumnSpacing="10">
+    <ScrollView>
+        <VerticalStackLayout Spacing="16" Padding="16">
 
-        <Image Grid.ColumnSpan="2"
-               Source="dotnet_bot.png"
-               BackgroundColor="Orange"/>
-        <Entry Placeholder="Enter Tack"
-               Grid.Row="1"/>
-        <Button Text="Add"
-                Grid.Row="1"
-                Grid.Column="1"/>
-        <CollectionView Grid.Row="2" Grid.ColumnSpan="2">
+            <!-- Carte Calendrier -->
+            <Border BackgroundColor="{AppThemeBinding Light={StaticResource CardBackgroundLight}, Dark={StaticResource CardBackgroundDark}}"
+                    Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 16"
+                    Padding="14">
+                <VerticalStackLayout Spacing="10">
 
-            <CollectionView.ItemsSource>
-                <x:Array Type="{x:Type x:String}">
-                    <x:String>Apples</x:String>
-                    <x:String>Bananas</x:String>
-                    <x:String>Pineapple</x:String>
-                </x:Array>
-            </CollectionView.ItemsSource>
-            
-        </CollectionView>
-    </Grid>
-    
+                    <!-- Barre de navigation du mois -->
+                    <Grid ColumnDefinitions="Auto,*,Auto,Auto" ColumnSpacing="8">
+                        <Button Text="‹"
+                                Clicked="OnPreviousMonthClicked"
+                                FontSize="20"
+                                FontAttributes="Bold"
+                                WidthRequest="42"
+                                HeightRequest="42"
+                                Padding="0"
+                                CornerRadius="10"
+                                BackgroundColor="{AppThemeBinding Light={StaticResource Gray100}, Dark={StaticResource Gray900}}"
+                                TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
 
+                        <Label x:Name="MonthYearLabel"
+                               Grid.Column="1"
+                               FontSize="18"
+                               FontAttributes="Bold"
+                               VerticalOptions="Center"
+                               HorizontalOptions="Center"
+                               TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
+
+                        <Button Text="Auj."
+                                Grid.Column="2"
+                                Clicked="OnTodayClicked"
+                                FontSize="12"
+                                FontAttributes="Bold"
+                                HeightRequest="42"
+                                Padding="10,0"
+                                CornerRadius="10"
+                                BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource Gray900}}"
+                                TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+
+                        <Button Text="›"
+                                Grid.Column="3"
+                                Clicked="OnNextMonthClicked"
+                                FontSize="20"
+                                FontAttributes="Bold"
+                                WidthRequest="42"
+                                HeightRequest="42"
+                                Padding="0"
+                                CornerRadius="10"
+                                BackgroundColor="{AppThemeBinding Light={StaticResource Gray100}, Dark={StaticResource Gray900}}"
+                                TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
+                    </Grid>
+
+                    <!-- Jours de la semaine -->
+                    <Grid ColumnDefinitions="*,*,*,*,*,*,*" Padding="0,4,0,0">
+                        <Label Text="Lun" Grid.Column="0" HorizontalTextAlignment="Center" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Label Text="Mar" Grid.Column="1" HorizontalTextAlignment="Center" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Label Text="Mer" Grid.Column="2" HorizontalTextAlignment="Center" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Label Text="Jeu" Grid.Column="3" HorizontalTextAlignment="Center" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Label Text="Ven" Grid.Column="4" HorizontalTextAlignment="Center" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Label Text="Sam" Grid.Column="5" HorizontalTextAlignment="Center" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Label Text="Dim" Grid.Column="6" HorizontalTextAlignment="Center" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                    </Grid>
+
+                    <!-- Grille des jours du mois (6x7 remplie en code-behind) -->
+                    <Grid x:Name="CalendarGrid"
+                          ColumnDefinitions="*,*,*,*,*,*,*"
+                          RowDefinitions="Auto,Auto,Auto,Auto,Auto,Auto"
+                          ColumnSpacing="4"
+                          RowSpacing="4" />
+
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- En-tête de la journée sélectionnée + bouton Ajouter -->
+            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="12">
+                <VerticalStackLayout VerticalOptions="Center" Spacing="2">
+                    <Label x:Name="SelectedDateLabel"
+                           FontSize="17"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
+                    <Label x:Name="DayStatsLabel"
+                           FontSize="13"
+                           TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                </VerticalStackLayout>
+
+                <Button Grid.Column="1"
+                        Text="+ Nouvelle job"
+                        Clicked="OnAddJobClicked"
+                        BackgroundColor="{StaticResource Accent}"
+                        TextColor="White"
+                        FontAttributes="Bold"
+                        CornerRadius="12"
+                        Padding="14,10"
+                        VerticalOptions="Center" />
+            </Grid>
+
+            <!-- Liste des jobs du jour -->
+            <VerticalStackLayout x:Name="JobsListLayout" Spacing="10">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="models:MovingJob">
+                        <Border BackgroundColor="{AppThemeBinding Light={StaticResource CardBackgroundLight}, Dark={StaticResource CardBackgroundDark}}"
+                                Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 14"
+                                Padding="14">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnJobTapped" CommandParameter="{Binding .}" />
+                            </Border.GestureRecognizers>
+
+                            <Grid ColumnDefinitions="Auto,*,Auto" ColumnSpacing="12">
+                                <!-- Badge Heure -->
+                                <Border BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource Gray900}}"
+                                        StrokeThickness="0"
+                                        StrokeShape="RoundRectangle 10"
+                                        Padding="10,8"
+                                        VerticalOptions="Center">
+                                    <Label Text="{Binding FormattedTime}"
+                                           FontSize="15"
+                                           FontAttributes="Bold"
+                                           TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                </Border>
+
+                                <!-- Infos client et meubles -->
+                                <VerticalStackLayout Grid.Column="1" Spacing="3" VerticalOptions="Center">
+                                    <Label Text="{Binding ClientName}"
+                                           FontSize="16"
+                                           FontAttributes="Bold"
+                                           LineBreakMode="TailTruncation" />
+                                    <Label Text="{Binding RouteSummary}"
+                                           IsVisible="{Binding HasRouteSummary}"
+                                           FontSize="12"
+                                           LineBreakMode="TailTruncation"
+                                           TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                    <Label Text="{Binding SummaryLine}"
+                                           FontSize="12"
+                                           TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                                    <Label Text="{Binding PaymentMethod, StringFormat='Paiement : {0}'}"
+                                           IsVisible="{Binding HasPaymentMethod}"
+                                           FontSize="11"
+                                           TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                                </VerticalStackLayout>
+
+                                <!-- Prix total et statut facture -->
+                                <VerticalStackLayout Grid.Column="2" VerticalOptions="Center" HorizontalOptions="End" Spacing="3">
+                                    <Label Text="{Binding DisplayedAmount, StringFormat='{0:0.00} $'}"
+                                           FontSize="16"
+                                           FontAttributes="Bold"
+                                           TextColor="{StaticResource Accent}"
+                                           HorizontalTextAlignment="End" />
+                                    <Border IsVisible="{Binding HasInvoiceStatus}"
+                                            BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource Gray900}}"
+                                            StrokeThickness="0"
+                                            StrokeShape="RoundRectangle 6"
+                                            Padding="6,2"
+                                            HorizontalOptions="End">
+                                        <Label Text="{Binding InvoiceStatus}"
+                                               FontSize="10"
+                                               FontAttributes="Bold"
+                                               TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                    </Border>
+                                    <Label Text="Ouvrir ›"
+                                           FontSize="11"
+                                           TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}"
+                                           HorizontalTextAlignment="End" />
+                                </VerticalStackLayout>
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+            <!-- État vide -->
+            <Border x:Name="EmptyStateCard"
+                    IsVisible="False"
+                    BackgroundColor="{AppThemeBinding Light={StaticResource CardBackgroundLight}, Dark={StaticResource CardBackgroundDark}}"
+                    Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14"
+                    Padding="24">
+                <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                    <Label Text="Aucune job planifiée"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           HorizontalTextAlignment="Center" />
+                    <Label Text="Appuyez sur « + Nouvelle job » pour ajouter un client, l'heure et la liste des meubles."
+                           FontSize="13"
+                           HorizontalTextAlignment="Center"
+                           TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
 </ContentPage>

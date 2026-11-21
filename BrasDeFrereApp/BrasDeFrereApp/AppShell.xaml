@@ -4,11 +4,24 @@
     xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
     xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
     xmlns:local="clr-namespace:BrasDeFrereApp"
-    Title="BrasDeFrereApp">
+    xmlns:pages="clr-namespace:BrasDeFrereApp.Pages"
+    Title="Bras de Frère">
 
-    <ShellContent
-        Title="Home"
-        ContentTemplate="{DataTemplate local:MainPage}"
-        Route="MainPage" />
+    <TabBar>
+        <ShellContent
+            Title="Calendrier"
+            ContentTemplate="{DataTemplate local:MainPage}"
+            Route="MainPage" />
+
+        <ShellContent
+            Title="Clients"
+            ContentTemplate="{DataTemplate pages:ClientsPage}"
+            Route="ClientsPage" />
+
+        <ShellContent
+            Title="Meubles"
+            ContentTemplate="{DataTemplate pages:CatalogPage}"
+            Route="CatalogPage" />
+    </TabBar>
 
 </Shell>

@@ -1,0 +1,222 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:models="clr-namespace:BrasDeFrereApp.Models"
+             x:Class="BrasDeFrereApp.Pages.ClientsPage"
+             Title="Clients"
+             BackgroundColor="{AppThemeBinding Light={StaticResource PageBackgroundLight}, Dark={StaticResource PageBackgroundDark}}">
+
+    <ScrollView>
+        <VerticalStackLayout Spacing="16" Padding="16">
+
+            <!-- Formulaire d'ajout / modification d'un client -->
+            <Border BackgroundColor="{AppThemeBinding Light={StaticResource CardBackgroundLight}, Dark={StaticResource CardBackgroundDark}}"
+                    Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 16"
+                    Padding="16">
+                <VerticalStackLayout Spacing="10">
+                    <Label x:Name="FormTitleLabel"
+                           Text="Enregistrer un client"
+                           FontSize="16"
+                           FontAttributes="Bold"
+                           TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="Nom *" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="10,2">
+                            <Entry x:Name="NameEntry"
+                                   Placeholder="Ex. Marie Gagnon" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="10">
+                        <VerticalStackLayout Spacing="4">
+                            <Label Text="Courriel" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                            <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                    StrokeShape="RoundRectangle 10"
+                                    Padding="10,2">
+                                <Entry x:Name="EmailEntry"
+                                       Placeholder="nom@exemple.com"
+                                       Keyboard="Email" />
+                            </Border>
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1" Spacing="4">
+                            <Label Text="Téléphone" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                            <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                    StrokeShape="RoundRectangle 10"
+                                    Padding="10,2">
+                                <Entry x:Name="PhoneEntry"
+                                       Placeholder="514-555-0199"
+                                       Keyboard="Telephone" />
+                            </Border>
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="Adresse du domicile" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="10,2">
+                            <Entry x:Name="HomeAddressEntry"
+                                   Placeholder="123 rue Principale, Montréal" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Grid ColumnDefinitions="*,Auto">
+                            <Label Text="Lieu de départ"
+                                   FontSize="12"
+                                   FontAttributes="Bold"
+                                   VerticalOptions="Center"
+                                   TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                            <Button Grid.Column="1"
+                                    Text="= Domicile"
+                                    Clicked="OnCopyHomeToPickupClicked"
+                                    FontSize="11"
+                                    HeightRequest="30"
+                                    MinimumHeightRequest="30"
+                                    Padding="8,0"
+                                    CornerRadius="6"
+                                    BackgroundColor="{AppThemeBinding Light={StaticResource Secondary}, Dark={StaticResource Gray900}}"
+                                    TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                        </Grid>
+                        <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="10,2">
+                            <Entry x:Name="PickupAddressEntry"
+                                   Placeholder="Adresse de départ" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="Lieu d'arrivée" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="10,2">
+                            <Entry x:Name="DropoffAddressEntry"
+                                   Placeholder="Adresse de destination" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="Méthode de paiement" FontSize="12" FontAttributes="Bold" TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                        <Border Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeShape="RoundRectangle 10"
+                                Padding="8,0">
+                            <Picker x:Name="PaymentMethodPicker"
+                                    Title="Choisir une méthode de paiement..." />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8" Margin="0,4,0,0">
+                        <Button x:Name="SaveClientButton"
+                                Text="+ Enregistrer le client"
+                                Clicked="OnSaveClientClicked"
+                                BackgroundColor="{StaticResource Accent}"
+                                TextColor="White"
+                                FontAttributes="Bold"
+                                CornerRadius="12" />
+
+                        <Button x:Name="CancelEditButton"
+                                Grid.Column="1"
+                                Text="Annuler"
+                                IsVisible="False"
+                                Clicked="OnCancelEditClicked"
+                                BackgroundColor="{AppThemeBinding Light={StaticResource Gray200}, Dark={StaticResource Gray600}}"
+                                TextColor="{AppThemeBinding Light={StaticResource Gray900}, Dark={StaticResource White}}"
+                                FontAttributes="Bold"
+                                CornerRadius="12" />
+                    </Grid>
+                </VerticalStackLayout>
+            </Border>
+
+            <!-- Liste des clients -->
+            <VerticalStackLayout Spacing="2">
+                <Label x:Name="ClientsCountLabel"
+                       Text="Clients enregistrés (0)"
+                       FontSize="15"
+                       FontAttributes="Bold"
+                       TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource White}}" />
+                <Label Text="Appuyez sur un client pour modifier ses informations."
+                       FontSize="12"
+                       TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+            </VerticalStackLayout>
+
+            <Border x:Name="EmptyClientsCard"
+                    IsVisible="False"
+                    BackgroundColor="{AppThemeBinding Light={StaticResource CardBackgroundLight}, Dark={StaticResource CardBackgroundDark}}"
+                    Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                    StrokeThickness="1"
+                    StrokeShape="RoundRectangle 14"
+                    Padding="20">
+                <Label Text="Aucun client enregistré pour le moment. Les clients ajoutés ici ou dans une job apparaîtront dans cette liste."
+                       FontSize="13"
+                       HorizontalTextAlignment="Center"
+                       TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+            </Border>
+
+            <VerticalStackLayout x:Name="ClientsListLayout" Spacing="8">
+                <BindableLayout.ItemTemplate>
+                    <DataTemplate x:DataType="models:Client">
+                        <Border BackgroundColor="{AppThemeBinding Light={StaticResource CardBackgroundLight}, Dark={StaticResource CardBackgroundDark}}"
+                                Stroke="{AppThemeBinding Light={StaticResource BorderLight}, Dark={StaticResource BorderDark}}"
+                                StrokeThickness="1"
+                                StrokeShape="RoundRectangle 14"
+                                Padding="14,12">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnClientTapped" CommandParameter="{Binding .}" />
+                            </Border.GestureRecognizers>
+
+                            <Grid ColumnDefinitions="*,Auto" ColumnSpacing="10">
+                                <VerticalStackLayout Spacing="3" VerticalOptions="Center">
+                                    <Label Text="{Binding Name}"
+                                           FontSize="15"
+                                           FontAttributes="Bold" />
+                                    <Label Text="{Binding ContactLine}"
+                                           IsVisible="{Binding HasContactLine}"
+                                           FontSize="12"
+                                           TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                                    <Label Text="{Binding HomeAddress, StringFormat='Domicile : {0}'}"
+                                           IsVisible="{Binding HasHomeAddress}"
+                                           FontSize="12"
+                                           LineBreakMode="TailTruncation"
+                                           TextColor="{AppThemeBinding Light={StaticResource MutedTextLight}, Dark={StaticResource MutedTextDark}}" />
+                                    <Label Text="{Binding RouteLine}"
+                                           IsVisible="{Binding HasRouteLine}"
+                                           FontSize="12"
+                                           LineBreakMode="TailTruncation"
+                                           TextColor="{AppThemeBinding Light={StaticResource Primary}, Dark={StaticResource PrimaryDark}}" />
+                                    <Label Text="{Binding PaymentMethod, StringFormat='Paiement : {0}'}"
+                                           IsVisible="{Binding HasPaymentMethod}"
+                                           FontSize="12"
+                                           FontAttributes="Bold"
+                                           TextColor="{StaticResource Accent}" />
+                                </VerticalStackLayout>
+
+                                <Button Grid.Column="1"
+                                        Text="✕"
+                                        Clicked="OnDeleteClientClicked"
+                                        CommandParameter="{Binding .}"
+                                        WidthRequest="38"
+                                        HeightRequest="38"
+                                        MinimumWidthRequest="38"
+                                        MinimumHeightRequest="38"
+                                        Padding="0"
+                                        CornerRadius="8"
+                                        BackgroundColor="{AppThemeBinding Light={StaticResource Gray100}, Dark={StaticResource Gray900}}"
+                                        TextColor="{StaticResource Danger}"
+                                        FontAttributes="Bold"
+                                        VerticalOptions="Start" />
+                            </Grid>
+                        </Border>
+                    </DataTemplate>
+                </BindableLayout.ItemTemplate>
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
